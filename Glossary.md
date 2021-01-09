@@ -1,0 +1,27 @@
+- Guangyun 廣韻
+- Jiyun 集韻
+- Qieyun 切韻
+- division 等
+- division-I 一等
+- division-II 二等
+- division-III 三等
+- division-IV 四等
+- extrapolated pronunciation 推導發音
+- fanqie lower character 反切下字
+- fanqie upper character 反切上字
+- fanqie 反切
+- four tones 四聲
+- historical Chinese phonology 漢語音韻學
+- initial 母，聲紐
+- labiodental initials 輕脣音
+- late middle Chinese, LMC 晚期中古漢語
+- middle Chinese, MC 中古漢語
+- orthodox character （與異體字相對的）正體字
+- phonological system 音系
+- repeated initials 重紐
+- rhyme book 韻書
+- rhyme group 韻部
+- rhyme table 韻圖
+- rounding 開合，呼
+- tone 聲調
+- variant character 異體字
