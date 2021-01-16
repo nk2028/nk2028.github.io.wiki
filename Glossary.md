@@ -2,6 +2,7 @@
 
 - Guangyun 廣韻
 - Jiyun 集韻
+- Qieyun phonological system 切韻音系
 - Qieyun 切韻
 - division 等
 - division-I 一等
@@ -20,6 +21,8 @@
 - late middle Chinese, LMC 晚期中古漢語
 - middle Chinese, MC 中古漢語
 - orthodox character （與異體字相對的）正體字
+- phonological position of the Qieyun phonological system 切韻音系音韻地位
+- phonological position 音韻地位
 - phonological system 音系
 - repeated initials 重紐
 - rhyme book 韻書
@@ -35,5 +38,3 @@
 - phonological description 音韻描述 (e.g. 羣開三A支平)
 - phonological encoding 音韻編碼 (e.g. fEQ)
 - phonological expression 音韻表達式 (e.g. 幫組 或 模韻)
-- pronunciation in Middle Chinese 中古音地位
-- pronunciation 音韻地位
