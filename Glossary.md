@@ -21,6 +21,7 @@
 - late middle Chinese, LMC 晚期中古漢語
 - middle Chinese, MC 中古漢語
 - orthodox character （與異體字相對的）正體字
+- phonetically neutralized 開合中立
 - phonological position of the Qieyun phonological system 切韻音系音韻地位
 - phonological position 音韻地位
 - phonological system 音系
