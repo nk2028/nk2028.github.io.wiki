@@ -1,3 +1,5 @@
+Please check the documentation of qieyun-python for the latest version of this documentation.
+
 ## 基本音韻屬性
 
 **1. 聲紐 (initials)**
